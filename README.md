@@ -1,1 +1,1 @@
-Texto original de master
+Soc a la branca master i mano jo.
